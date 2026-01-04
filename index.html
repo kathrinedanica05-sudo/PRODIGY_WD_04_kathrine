@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kathrine Danica | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth; /* smooth scrolling */
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* NAVBAR */
+nav{
+    background:#333;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav h2{
+    font-size:22px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav ul li a:hover{
+    text-decoration:underline;
+}
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 40px;
+    background:#555;
+    color:white;
+}
+
+.hero-text{
+    max-width:50%;
+}
+
+.hero-text h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.hero-text button{
+    padding:10px 25px;
+    border:none;
+    background:#1e90ff;
+    color:white;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+/* HERO IMAGE */
+.hero img{
+    width:300px;
+    border-radius:10px;
+}
+
+/* ABOUT SECTION */
+.about{
+    background:white;
+    padding:60px 40px;
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.about img{
+    width:220px;
+    border-radius:10px;
+}
+
+.about-text h2{
+    margin-bottom:10px;
+}
+
+.about-text p{
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.about-text button{
+    padding:10px 25px;
+    background:#1e90ff;
+    border:none;
+    color:white;
+    border-radius:4px;
+}
+
+/* SERVICES SECTION */
+.services{
+    background:#eef2ff;
+    padding:60px 40px;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e90ff;
+}
+
+.services p{
+    text-align:center;
+    line-height:1.6;
+}
+
+/* SKILLS SECTION */
+.skills{
+    background:white;
+    padding:60px 40px;
+}
+
+.skills h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e90ff;
+}
+
+.skills p{
+    text-align:center;
+    line-height:1.6;
+}
+
+/* EXPERIENCE SECTION */
+.experience{
+    background:#eef2ff;
+    padding:60px 40px;
+}
+
+.experience h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e90ff;
+}
+
+.experience p{
+    text-align:center;
+    line-height:1.6;
+}
+
+/* CONTACT SECTION */
+.contact{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:60px 40px;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Online Portfolio</h2>
+    <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT ME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>KATHRINE DANICA</h1>
+        <p>
+            Hi, I am Kathrine Danica, a passionate web developer and computer science student.
+            I enjoy creating clean, modern, and responsive websites using HTML, CSS, and JavaScript.
+        </p>
+        <p>
+            I am eager to learn new technologies, improve my skills, and build real-world projects
+            that provide meaningful user experiences.
+        </p>
+        <button>Hire Me</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2"
+         alt="Girl Profile">
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2"
+         alt="About Image">
+    <div class="about-text">
+        <h2>ABOUT ME</h2>
+        <p>
+            I am an enthusiastic front-end developer with a strong foundation in web technologies.
+            I focus on building visually appealing and user-friendly interfaces.
+        </p>
+        <p>
+            My goal is to continuously grow as a developer, work on challenging projects,
+            and contribute to innovative solutions in the tech industry.
+        </p>
+        <p>
+            I believe in writing clean code, following best practices, and delivering quality work
+            that meets both user and business needs.
+        </p>
+        <button>Download Resume</button>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+    <h2>SERVICES</h2>
+    <p>
+        Web Development | UI/UX Design | Responsive Design | Front-end Development | JavaScript Applications
+    </p>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills" id="skills">
+    <h2>SKILLS</h2>
+    <p>
+        HTML | CSS | JavaScript | Git & GitHub | Responsive Design | Bootstrap | React Basics
+    </p>
+</section>
+
+<!-- EXPERIENCE SECTION -->
+<section class="experience" id="experience">
+    <h2>EXPERIENCE</h2>
+    <p>
+        Internship at Codsoft Technologies | Web Development Projects | Front-end Development
+    </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2>CONTACT ME</h2>
+    <p>Email: kathrinedanica@email.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>LinkedIn: linkedin.com/in/kathrinedanica</p>
+</section>
+
+</body>
+</html>
